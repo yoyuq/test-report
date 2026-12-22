@@ -1,0 +1,10 @@
+{
+  "source": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/Variable/TTF/Subset/NotoSansSC-VF.ttf",
+  "license": "OFL.txt",
+  "derivation": "fontTools static instances at wght=400 and 700",
+  "sha256": {
+    "NotoSansSC-Bold.ttf": "0a15d1e760b2d59e75429068fd8e04ebbf8acbb4f4940b016f03ad149f9aa88f",
+    "NotoSansSC-Regular.ttf": "a37201d812bb9148ccad2cb166b64fdf4fc70fc146f441c6a3e70e28ed05071a"
+  },
+  "static_names": "Corrected Regular/Bold naming and style flags for distinct PDF font resources"
+}

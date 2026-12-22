@@ -1,0 +1,1 @@
+<testsuite name="Demo" tests="2" failures="1"><testcase classname="System" name="Wake"/><testcase classname="System" name="Restart"><failure message="Timeout"/></testcase></testsuite>

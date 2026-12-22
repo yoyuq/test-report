@@ -1,0 +1,106 @@
+{
+  "passed": true,
+  "tests": [
+    {
+      "name": "generate-hierarchical-report",
+      "passed": true,
+      "stderr": ""
+    },
+    {
+      "name": "page-1-content-matches-active-titles",
+      "passed": true,
+      "expected": [],
+      "actual": []
+    },
+    {
+      "name": "page-2-content-matches-active-titles",
+      "passed": true,
+      "expected": [
+        0,
+        1
+      ],
+      "actual": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "page-3-content-matches-active-titles",
+      "passed": true,
+      "expected": [
+        0,
+        1
+      ],
+      "actual": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "page-4-content-matches-active-titles",
+      "passed": true,
+      "expected": [
+        0,
+        2
+      ],
+      "actual": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "page-5-content-matches-active-titles",
+      "passed": true,
+      "expected": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "actual": [
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "continuation-without-heading-exercised",
+      "passed": true
+    },
+    {
+      "name": "multiple-modules-on-one-page-exercised",
+      "passed": true
+    },
+    {
+      "name": "saved-pdf-bold-and-normal-fonts",
+      "passed": true
+    },
+    {
+      "name": "long-title-wraps-without-truncation",
+      "passed": true
+    },
+    {
+      "name": "links-still-match-final-pages",
+      "passed": true
+    },
+    {
+      "name": "directory-top-aligned",
+      "passed": true
+    },
+    {
+      "name": "sparse-directory-more-readable-spacing",
+      "passed": true
+    },
+    {
+      "name": "dense-directory-fits-with-readable-size",
+      "passed": true
+    },
+    {
+      "name": "overfull-directory-rejected",
+      "passed": true
+    }
+  ],
+  "synthetic_examples": true,
+  "visual_review": "pending"
+}

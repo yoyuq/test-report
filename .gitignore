@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+trial/
+checks/
+check-core/
+check-legacy/
+

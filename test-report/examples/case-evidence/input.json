@@ -1,0 +1,196 @@
+{
+  "metadata": {
+    "title": "中文测试报告样例",
+    "project": "case-evidence",
+    "version": "1.0",
+    "date": "2026-11-16",
+    "example": true
+  },
+  "sources": [
+    {
+      "id": "record",
+      "path": "record.txt",
+      "version": "1.0"
+    },
+    {
+      "id": "standard",
+      "path": "criteria.txt"
+    },
+    {
+      "id": "data",
+      "path": "data.csv"
+    },
+    {
+      "id": "reference",
+      "path": "reference.png"
+    },
+    {
+      "id": "actual",
+      "path": "actual.png"
+    }
+  ],
+  "datasets": [
+    {
+      "id": "perf",
+      "source": "data",
+      "path": "data.csv",
+      "unit": "s"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "C1",
+      "source": "standard",
+      "dataset": "perf",
+      "metric": "error_rate",
+      "op": "<=",
+      "value": 0
+    },
+    {
+      "id": "C2",
+      "source": "standard",
+      "dataset": "perf",
+      "metric": "p95_ms",
+      "op": "<=",
+      "value": 200
+    }
+  ],
+  "modules": [
+    {
+      "title": "基本信息",
+      "blocks": [
+        {
+          "type": "text",
+          "evidence": [
+            "record"
+          ],
+          "text": "本报告使用合成数据验证程序。测试对象为示例服务 v1.0。"
+        }
+      ]
+    },
+    {
+      "title": "测试方案",
+      "blocks": [
+        {
+          "type": "text",
+          "evidence": [
+            "data"
+          ],
+          "text": "性能目标负载为 50，实际负载为 48，单位由记录定义。"
+        }
+      ]
+    },
+    {
+      "title": "用例详情",
+      "blocks": [
+        {
+          "type": "cases",
+          "evidence": [
+            "record"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "判定条件",
+      "blocks": [
+        {
+          "type": "criteria",
+          "evidence": [
+            "standard"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "结论",
+      "blocks": [
+        {
+          "type": "assessment",
+          "evidence": [
+            "record",
+            "data",
+            "standard"
+          ]
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "TC-01",
+      "source": "record",
+      "input": "正常凭据",
+      "expected": "接受",
+      "actual": "接受",
+      "status": "pass",
+      "screenshots": [
+        {
+          "source": "reference",
+          "role": "reference"
+        },
+        {
+          "source": "actual",
+          "role": "actual"
+        }
+      ],
+      "logs": [
+        {
+          "source": "record",
+          "start": 2,
+          "end": 2
+        }
+      ]
+    },
+    {
+      "id": "TC-02",
+      "source": "record",
+      "input": "错误密码",
+      "expected": "拒绝",
+      "actual": "拒绝",
+      "status": "pass",
+      "screenshots": [
+        {
+          "source": "reference",
+          "role": "reference"
+        },
+        {
+          "source": "actual",
+          "role": "actual"
+        }
+      ],
+      "logs": [
+        {
+          "source": "record",
+          "start": 3,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "id": "TC-03",
+      "source": "record",
+      "input": "错误密码",
+      "expected": "拒绝",
+      "actual": "接受",
+      "status": "fail",
+      "screenshots": [
+        {
+          "source": "reference",
+          "role": "reference"
+        },
+        {
+          "source": "actual",
+          "role": "actual"
+        }
+      ],
+      "logs": [
+        {
+          "source": "record",
+          "start": 4,
+          "end": 4
+        }
+      ]
+    }
+  ]
+}

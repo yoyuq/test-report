@@ -1,0 +1,82 @@
+{
+  "passed": true,
+  "tests": [
+    {
+      "name": "test_bad_definitions",
+      "passed": true
+    },
+    {
+      "name": "test_bounds",
+      "passed": true
+    },
+    {
+      "name": "test_case_transitions",
+      "passed": true
+    },
+    {
+      "name": "test_csv_import",
+      "passed": true
+    },
+    {
+      "name": "test_custom_theme",
+      "passed": true
+    },
+    {
+      "name": "test_definition_change",
+      "passed": true
+    },
+    {
+      "name": "test_en_pdf",
+      "passed": true
+    },
+    {
+      "name": "test_gallery",
+      "passed": true
+    },
+    {
+      "name": "test_inventory",
+      "passed": true
+    },
+    {
+      "name": "test_junit",
+      "passed": true
+    },
+    {
+      "name": "test_malformed_csv",
+      "passed": true
+    },
+    {
+      "name": "test_replay",
+      "passed": true
+    },
+    {
+      "name": "test_signed_deltas",
+      "passed": true
+    },
+    {
+      "name": "test_support_colors",
+      "passed": true
+    },
+    {
+      "name": "test_threshold_changes",
+      "passed": true
+    },
+    {
+      "name": "test_unit_and_prose",
+      "passed": true
+    },
+    {
+      "name": "test_unit_headers",
+      "passed": true
+    },
+    {
+      "name": "test_unit_syntax",
+      "passed": true
+    },
+    {
+      "name": "test_unmatched",
+      "passed": true
+    }
+  ],
+  "synthetic_examples": true
+}

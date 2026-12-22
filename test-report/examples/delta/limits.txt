@@ -1,0 +1,1 @@
+Synthetic bench limits: recall >= 90 %, FPS > 24, power < 6 W. Each model must meet all three limits.

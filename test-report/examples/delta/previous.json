@@ -1,0 +1,157 @@
+{
+  "metadata": {
+    "title": "Edge inference benchmark",
+    "project": "Lab demo",
+    "date": "2026-11-01",
+    "version": "1.0",
+    "example": true,
+    "kpis": [
+      {
+        "value": "2",
+        "label": "Models"
+      },
+      {
+        "value": "200",
+        "label": "Test samples"
+      },
+      {
+        "value": "3",
+        "label": "Criteria"
+      },
+      {
+        "value": "2",
+        "label": "System cases"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "bench",
+      "path": "previous.csv"
+    },
+    {
+      "id": "limits",
+      "path": "limits.txt"
+    },
+    {
+      "id": "cases",
+      "path": "previous-cases.json"
+    }
+  ],
+  "cases": [
+    {
+      "id": "C01",
+      "input": "Wake",
+      "expected": "Ready",
+      "actual": "Timeout",
+      "status": "fail",
+      "source": "cases"
+    },
+    {
+      "id": "C02",
+      "input": "Restart",
+      "expected": "Ready",
+      "actual": "Ready",
+      "status": "pass",
+      "source": "cases"
+    }
+  ],
+  "datasets": [
+    {
+      "id": "edge",
+      "id_column": "model",
+      "source": "bench",
+      "path": "previous.csv",
+      "metrics": [
+        {
+          "metric": "Recall",
+          "unit": "%",
+          "numerator": "hits",
+          "denominator": "total",
+          "scale": 100
+        },
+        {
+          "metric": "FPS",
+          "unit": "fps"
+        },
+        {
+          "metric": "Power",
+          "unit": "W",
+          "column": "power"
+        }
+      ]
+    }
+  ],
+  "criteria": [
+    {
+      "id": "R1",
+      "source": "limits",
+      "dataset": "edge",
+      "metric": "Recall",
+      "unit": "%",
+      "op": ">=",
+      "value": 90
+    },
+    {
+      "id": "R2",
+      "source": "limits",
+      "dataset": "edge",
+      "metric": "FPS",
+      "unit": "fps",
+      "op": ">",
+      "value": 24
+    },
+    {
+      "id": "R3",
+      "source": "limits",
+      "dataset": "edge",
+      "metric": "Power",
+      "unit": "W",
+      "op": "<",
+      "value": 6
+    }
+  ],
+  "modules": [
+    {
+      "title": "Benchmark results",
+      "blocks": [
+        {
+          "type": "results",
+          "evidence": [
+            "bench"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Acceptance checks",
+      "blocks": [
+        {
+          "type": "criteria",
+          "evidence": [
+            "limits"
+          ]
+        },
+        {
+          "type": "assessment",
+          "evidence": [
+            "bench",
+            "limits",
+            "cases"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "System cases",
+      "blocks": [
+        {
+          "type": "cases",
+          "evidence": [
+            "cases"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "C01",
+    "input": "Wake",
+    "expected": "Ready",
+    "actual": "Ready",
+    "status": "pass",
+    "source": "cases"
+  },
+  {
+    "id": "C02",
+    "input": "Restart",
+    "expected": "Ready",
+    "actual": "Timeout",
+    "status": "fail",
+    "source": "cases"
+  }
+]

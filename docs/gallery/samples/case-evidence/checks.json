@@ -1,0 +1,14 @@
+{
+  "links": true,
+  "bookmarks": true,
+  "body_right_boundary": true,
+  "boundary_findings": [],
+  "leading_punctuation": [],
+  "full_width": true,
+  "table_headers": true,
+  "headings_within_body": true,
+  "pagination": true,
+  "visual_review": "pending",
+  "semantic_review": "pending",
+  "data_validation": true
+}

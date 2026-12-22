@@ -1,0 +1,76 @@
+{
+  "errors": [],
+  "missing": [],
+  "metrics": {
+    "perf": [
+      {
+        "id": "R01",
+        "total": 100,
+        "failed": 0,
+        "error_rate": 0.0,
+        "p95_ms": 120.0,
+        "target_load": 50.0,
+        "actual_load": 48.0,
+        "p95_origin": "source aggregate"
+      },
+      {
+        "id": "R02",
+        "total": 100,
+        "failed": 0,
+        "error_rate": 0.0,
+        "p95_ms": 120.0,
+        "target_load": 50.0,
+        "actual_load": 48.0,
+        "p95_origin": "source aggregate"
+      },
+      {
+        "id": "R03",
+        "total": 100,
+        "failed": 0,
+        "error_rate": 0.0,
+        "p95_ms": 120.0,
+        "target_load": 50.0,
+        "actual_load": 48.0,
+        "p95_origin": "source aggregate"
+      }
+    ]
+  },
+  "evaluations": [
+    {
+      "criterion": "C1",
+      "row": "R01",
+      "passed": true
+    },
+    {
+      "criterion": "C1",
+      "row": "R02",
+      "passed": true
+    },
+    {
+      "criterion": "C1",
+      "row": "R03",
+      "passed": true
+    },
+    {
+      "criterion": "C2",
+      "row": "R01",
+      "passed": true
+    },
+    {
+      "criterion": "C2",
+      "row": "R02",
+      "passed": true
+    },
+    {
+      "criterion": "C2",
+      "row": "R03",
+      "passed": true
+    }
+  ],
+  "case_results": {
+    "pass": 2,
+    "fail": 1,
+    "blocked": 0
+  },
+  "assessment": "不通过"
+}

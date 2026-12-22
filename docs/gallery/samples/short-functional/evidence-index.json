@@ -1,0 +1,20 @@
+[
+  {
+    "id": "record",
+    "original": "record.txt",
+    "path": "attachments/001.txt",
+    "sha256": "e2c249d1fcb37089ed5bcab1a0a38e6a1dcb36e26c8e30c3a9322a5a9b8cb6bb"
+  },
+  {
+    "id": "standard",
+    "original": "criteria.txt",
+    "path": "attachments/002.txt",
+    "sha256": "32035ba6556e31770a0e7cb2d9f1ba8db272d01596ba9752e81ea538a831a045"
+  },
+  {
+    "id": "data",
+    "original": "data.csv",
+    "path": "attachments/003.csv",
+    "sha256": "a5af0a8aca06913c4f94312ee9c18b0e6c36cba3804d16e8b436906b662069e9"
+  }
+]

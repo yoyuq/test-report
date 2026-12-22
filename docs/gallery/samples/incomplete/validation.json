@@ -1,0 +1,48 @@
+{
+  "errors": [],
+  "missing": [
+    "缺少验收标准，不能直接宣布通过",
+    "数据集缺验收标准: perf"
+  ],
+  "metrics": {
+    "perf": [
+      {
+        "id": "R01",
+        "total": 100,
+        "failed": 0,
+        "error_rate": 0.0,
+        "p95_ms": 120.0,
+        "target_load": 50.0,
+        "actual_load": 48.0,
+        "p95_origin": "source aggregate"
+      },
+      {
+        "id": "R02",
+        "total": 100,
+        "failed": 0,
+        "error_rate": 0.0,
+        "p95_ms": 120.0,
+        "target_load": 50.0,
+        "actual_load": 48.0,
+        "p95_origin": "source aggregate"
+      },
+      {
+        "id": "R03",
+        "total": 100,
+        "failed": 0,
+        "error_rate": 0.0,
+        "p95_ms": 120.0,
+        "target_load": 50.0,
+        "actual_load": 48.0,
+        "p95_origin": "source aggregate"
+      }
+    ]
+  },
+  "evaluations": [],
+  "case_results": {
+    "pass": 0,
+    "fail": 0,
+    "blocked": 0
+  },
+  "assessment": "待定"
+}

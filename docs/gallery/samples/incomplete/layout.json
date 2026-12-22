@@ -1,0 +1,133 @@
+{
+  "pages": 1,
+  "navigation": [
+    {
+      "label": "一、基本信息",
+      "level": 0,
+      "path": "一、基本信息",
+      "key": "nav0",
+      "page": 1,
+      "y": 126
+    },
+    {
+      "label": "二、测试方案",
+      "level": 0,
+      "path": "二、测试方案",
+      "key": "nav1",
+      "page": 1,
+      "y": 196
+    },
+    {
+      "label": "三、执行结果",
+      "level": 0,
+      "path": "三、执行结果",
+      "key": "nav2",
+      "page": 1,
+      "y": 266
+    },
+    {
+      "label": "四、结论",
+      "level": 0,
+      "path": "四、结论",
+      "key": "nav3",
+      "page": 1,
+      "y": 433.2
+    }
+  ],
+  "page_start_paths": {
+    "1": "一、基本信息"
+  },
+  "flow_positions": [
+    {
+      "page": 1,
+      "y": 49,
+      "bottom": 126,
+      "kind": "cover",
+      "headers": []
+    },
+    {
+      "page": 1,
+      "y": 126,
+      "bottom": 158,
+      "kind": "heading",
+      "headers": []
+    },
+    {
+      "page": 1,
+      "y": 158,
+      "bottom": 196,
+      "kind": "text",
+      "headers": []
+    },
+    {
+      "page": 1,
+      "y": 196,
+      "bottom": 228,
+      "kind": "heading",
+      "headers": []
+    },
+    {
+      "page": 1,
+      "y": 228,
+      "bottom": 266,
+      "kind": "text",
+      "headers": []
+    },
+    {
+      "page": 1,
+      "y": 266,
+      "bottom": 298,
+      "kind": "heading",
+      "headers": []
+    },
+    {
+      "page": 1,
+      "y": 298,
+      "bottom": 322,
+      "kind": "text",
+      "headers": []
+    },
+    {
+      "page": 1,
+      "y": 322,
+      "bottom": 433.2,
+      "kind": "table",
+      "headers": [
+        "记录",
+        "总数 / 失败",
+        "错误率",
+        "P95 (ms)",
+        "目标 / 实际负载"
+      ]
+    },
+    {
+      "page": 1,
+      "y": 433.2,
+      "bottom": 465.2,
+      "kind": "heading",
+      "headers": []
+    },
+    {
+      "page": 1,
+      "y": 465.2,
+      "bottom": 518.2,
+      "kind": "text",
+      "headers": []
+    },
+    {
+      "page": 1,
+      "y": 518.2,
+      "bottom": 542.2,
+      "kind": "text",
+      "headers": []
+    },
+    {
+      "page": 1,
+      "y": 542.2,
+      "bottom": 566.2,
+      "kind": "text",
+      "headers": []
+    }
+  ],
+  "margin_pt": 56.7
+}

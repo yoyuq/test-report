@@ -1,0 +1,166 @@
+{
+  "tests": [
+    {
+      "name": "short-functional",
+      "passed": true,
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "short-functional-portable-rerun",
+      "passed": true,
+      "stderr": ""
+    },
+    {
+      "name": "short-functional-overwrite-protection",
+      "passed": true
+    },
+    {
+      "name": "short-functional-pdf-checks",
+      "passed": true
+    },
+    {
+      "name": "long-performance",
+      "passed": true,
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "long-performance-portable-rerun",
+      "passed": true,
+      "stderr": ""
+    },
+    {
+      "name": "long-performance-overwrite-protection",
+      "passed": true
+    },
+    {
+      "name": "long-performance-pdf-checks",
+      "passed": true
+    },
+    {
+      "name": "incomplete",
+      "passed": true,
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "incomplete-portable-rerun",
+      "passed": true,
+      "stderr": ""
+    },
+    {
+      "name": "incomplete-overwrite-protection",
+      "passed": true
+    },
+    {
+      "name": "incomplete-pdf-checks",
+      "passed": true
+    },
+    {
+      "name": "conflicting",
+      "passed": true,
+      "returncode": 1,
+      "stderr": ""
+    },
+    {
+      "name": "case-evidence",
+      "passed": true,
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "case-evidence-portable-rerun",
+      "passed": true,
+      "stderr": ""
+    },
+    {
+      "name": "case-evidence-overwrite-protection",
+      "passed": true
+    },
+    {
+      "name": "case-evidence-pdf-checks",
+      "passed": true
+    },
+    {
+      "name": "unknown-source",
+      "passed": true
+    },
+    {
+      "name": "duplicate-source",
+      "passed": true
+    },
+    {
+      "name": "version-conflict",
+      "passed": true
+    },
+    {
+      "name": "invalid-log-range",
+      "passed": true
+    },
+    {
+      "name": "style-pdf-checks",
+      "passed": true
+    },
+    {
+      "name": "plain-bold-list",
+      "passed": true
+    },
+    {
+      "name": "distinguishable-line-series",
+      "passed": true
+    },
+    {
+      "name": "unit-and-decimal-display",
+      "passed": true
+    },
+    {
+      "name": "misplaced-figure-rejected",
+      "passed": true
+    },
+    {
+      "name": "line-start-wrap",
+      "passed": true
+    },
+    {
+      "name": "layout-edges-pdf",
+      "passed": true
+    },
+    {
+      "name": "consecutive-list-sources",
+      "passed": true
+    },
+    {
+      "name": "guide-label-space",
+      "passed": true
+    },
+    {
+      "name": "range-endpoint-space",
+      "passed": true
+    },
+    {
+      "name": "missing-numeric-alignment",
+      "passed": true
+    },
+    {
+      "name": "empty-column-left",
+      "passed": true
+    },
+    {
+      "name": "scatter-tick-format",
+      "passed": true
+    },
+    {
+      "name": "leading-punctuation-rejected",
+      "passed": true
+    },
+    {
+      "name": "independent-unzip-run",
+      "passed": true,
+      "stderr": ""
+    }
+  ],
+  "passed": true,
+  "visual_review": "not performed by this script",
+  "synthetic_examples": true
+}

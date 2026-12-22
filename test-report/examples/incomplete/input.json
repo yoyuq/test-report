@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "title": "中文测试报告样例",
+    "project": "incomplete",
+    "version": "1.0",
+    "date": "2026-11-16",
+    "example": true
+  },
+  "sources": [
+    {
+      "id": "record",
+      "path": "record.txt",
+      "version": "1.0"
+    },
+    {
+      "id": "standard",
+      "path": "criteria.txt"
+    },
+    {
+      "id": "data",
+      "path": "data.csv"
+    }
+  ],
+  "datasets": [
+    {
+      "id": "perf",
+      "source": "data",
+      "path": "data.csv",
+      "unit": "s"
+    }
+  ],
+  "criteria": [],
+  "modules": [
+    {
+      "title": "基本信息",
+      "blocks": [
+        {
+          "type": "text",
+          "evidence": [
+            "record"
+          ],
+          "text": "本报告使用合成数据验证程序。测试对象为示例服务 v1.0。"
+        }
+      ]
+    },
+    {
+      "title": "测试方案",
+      "blocks": [
+        {
+          "type": "text",
+          "evidence": [
+            "data"
+          ],
+          "text": "性能目标负载为 50，实际负载为 48，单位由记录定义。"
+        }
+      ]
+    },
+    {
+      "title": "执行结果",
+      "blocks": [
+        {
+          "type": "results",
+          "evidence": [
+            "data"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "结论",
+      "blocks": [
+        {
+          "type": "assessment",
+          "evidence": [
+            "record",
+            "data"
+          ]
+        }
+      ]
+    }
+  ]
+}

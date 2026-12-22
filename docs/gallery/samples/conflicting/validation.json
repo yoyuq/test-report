@@ -1,0 +1,14 @@
+{
+  "errors": [
+    "perf: invalid denominator/count/value"
+  ],
+  "missing": [],
+  "metrics": {},
+  "evaluations": [],
+  "case_results": {
+    "pass": 0,
+    "fail": 0,
+    "blocked": 0
+  },
+  "assessment": "通过"
+}

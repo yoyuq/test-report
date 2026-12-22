@@ -1,0 +1,41 @@
+name: Test report
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.10", "3.12"]
+    env:
+      PYTHONUTF8: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    defaults:
+      run:
+        working-directory: test-report
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: test-report/requirements.txt
+      - run: python -m pip install -r requirements.txt
+      - name: Render examples and check 36 regressions
+        run: python scripts/verify_examples.py --work-dir ../checks/core
+      - name: Check old sidebar
+        run: python scripts/verify_sidebar.py --work-dir ../checks/sidebar
+      - name: Verify measurements, parsers, comparisons and themes
+        run: python scripts/verify_v4.py
+      - name: Check regression counts
+        run: python -c "import json,pathlib; assert all(len(json.loads(pathlib.Path('../checks',name,'verification.json').read_text('utf8'))['tests']) >= n for name,n in [('core',36),('sidebar',15)])"
+      - name: Show live badge link
+        shell: bash
+        run: |
+          url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/workflows/ci.yml"
+          echo "[![CI]($url/badge.svg)]($url)" >> "$GITHUB_STEP_SUMMARY"
+          echo "\`[![CI]($url/badge.svg)]($url)\`" >> "$GITHUB_STEP_SUMMARY"
+

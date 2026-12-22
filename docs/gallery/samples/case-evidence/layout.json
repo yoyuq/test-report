@@ -1,0 +1,191 @@
+{
+  "pages": 3,
+  "navigation": [
+    {
+      "label": "一、基本信息",
+      "level": 0,
+      "path": "一、基本信息",
+      "key": "nav0",
+      "page": 1,
+      "y": 126
+    },
+    {
+      "label": "二、测试方案",
+      "level": 0,
+      "path": "二、测试方案",
+      "key": "nav1",
+      "page": 1,
+      "y": 196
+    },
+    {
+      "label": "三、用例详情",
+      "level": 0,
+      "path": "三、用例详情",
+      "key": "nav2",
+      "page": 1,
+      "y": 266
+    },
+    {
+      "label": "四、判定条件",
+      "level": 0,
+      "path": "四、判定条件",
+      "key": "nav3",
+      "page": 3,
+      "y": 49
+    },
+    {
+      "label": "五、结论",
+      "level": 0,
+      "path": "五、结论",
+      "key": "nav4",
+      "page": 3,
+      "y": 170.14999999999998
+    }
+  ],
+  "page_start_paths": {
+    "1": "一、基本信息",
+    "2": "三、用例详情",
+    "3": "四、判定条件"
+  },
+  "flow_positions": [
+    {
+      "page": 1,
+      "y": 49,
+      "bottom": 126,
+      "kind": "cover",
+      "headers": []
+    },
+    {
+      "page": 1,
+      "y": 126,
+      "bottom": 158,
+      "kind": "heading",
+      "headers": []
+    },
+    {
+      "page": 1,
+      "y": 158,
+      "bottom": 196,
+      "kind": "text",
+      "headers": []
+    },
+    {
+      "page": 1,
+      "y": 196,
+      "bottom": 228,
+      "kind": "heading",
+      "headers": []
+    },
+    {
+      "page": 1,
+      "y": 228,
+      "bottom": 266,
+      "kind": "text",
+      "headers": []
+    },
+    {
+      "page": 1,
+      "y": 266,
+      "bottom": 298,
+      "kind": "heading",
+      "headers": []
+    },
+    {
+      "page": 1,
+      "y": 298,
+      "bottom": 582.5,
+      "kind": "cases",
+      "headers": []
+    },
+    {
+      "page": 1,
+      "y": 582.5,
+      "bottom": 651.5,
+      "kind": "text",
+      "headers": []
+    },
+    {
+      "page": 2,
+      "y": 49,
+      "bottom": 333.5,
+      "kind": "cases",
+      "headers": []
+    },
+    {
+      "page": 2,
+      "y": 333.5,
+      "bottom": 402.5,
+      "kind": "text",
+      "headers": []
+    },
+    {
+      "page": 2,
+      "y": 402.5,
+      "bottom": 687.0,
+      "kind": "cases",
+      "headers": []
+    },
+    {
+      "page": 2,
+      "y": 687.0,
+      "bottom": 756.0,
+      "kind": "text",
+      "headers": []
+    },
+    {
+      "page": 3,
+      "y": 49,
+      "bottom": 81,
+      "kind": "heading",
+      "headers": []
+    },
+    {
+      "page": 3,
+      "y": 81,
+      "bottom": 170.14999999999998,
+      "kind": "table",
+      "headers": [
+        "条件",
+        "数据集",
+        "指标",
+        "要求"
+      ]
+    },
+    {
+      "page": 3,
+      "y": 170.14999999999998,
+      "bottom": 202.14999999999998,
+      "kind": "heading",
+      "headers": []
+    },
+    {
+      "page": 3,
+      "y": 202.14999999999998,
+      "bottom": 255.14999999999998,
+      "kind": "text",
+      "headers": []
+    },
+    {
+      "page": 3,
+      "y": 255.14999999999998,
+      "bottom": 279.15,
+      "kind": "text",
+      "headers": []
+    },
+    {
+      "page": 3,
+      "y": 279.15,
+      "bottom": 303.15,
+      "kind": "text",
+      "headers": []
+    },
+    {
+      "page": 3,
+      "y": 303.15,
+      "bottom": 327.15,
+      "kind": "text",
+      "headers": []
+    }
+  ],
+  "margin_pt": 56.7
+}
